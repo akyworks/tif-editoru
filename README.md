@@ -1,5 +1,9 @@
 # UYAP TIFF Görüntüleyici
 
+> **Bu programın özellikleri artık [UYAP Evrak Asistanı](https://github.com/akyworks/uyap-evrak-asistani/releases/latest) içinde.**
+> TIFF Görüntüleyici'nin yeni sürümü çıkmayacak; son sürümü indirilebilir durumda kalıyor. Intel işlemcili Mac'lerde ve
+> macOS 14.4'ten eski Mac'lerde bu programı kullanmayı sürdürebilirsiniz.
+
 UYAP, emniyet ve mahkemelerden gelen çok sayfalı `.tif` / `.tiff` evraklar (1-bit CCITT G4,
 faks çözünürlüğü, ters taranmış sayfalar, devasa dosyalar) için Windows ve macOS'ta çalışan
 masaüstü görüntüleyici. Python + Qt (PySide6) ile yazılmıştır.
